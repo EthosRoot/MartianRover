@@ -1,0 +1,7 @@
+Validator: unified_planning.engines.SequentialPlanValidator (1.3.0)
+Domain: c:\Users\juand\git\master_delete\MartianRover\integrante5\pddl\rovers_parte4_dominio.pddl
+Problem: c:\Users\juand\git\master_delete\MartianRover\integrante5\pddl\rovers_parte4_problema.pddl
+Plan: c:\Users\juand\git\master_delete\MartianRover\integrante5\planes\plan_parte4_lama-first.txt
+Plan length: 48
+Status: ValidationResultStatus.VALID
+Reason: None

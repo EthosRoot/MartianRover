@@ -1,0 +1,474 @@
+Type-checking navigate-bat
+...action passes type checking.
+Type-checking tow_lander
+...action passes type checking.
+Type-checking recharge
+...action passes type checking.
+Type-checking sample_soil
+...action passes type checking.
+Type-checking sample_rock
+...action passes type checking.
+Type-checking drop
+...action passes type checking.
+Type-checking calibrate
+...action passes type checking.
+Type-checking take_image
+...action passes type checking.
+Type-checking communicate_soil_data
+...action passes type checking.
+Type-checking communicate_rock_data
+...action passes type checking.
+Type-checking communicate_image_data
+...action passes type checking.
+Checking plan: plan
+Plan to validate:
+
+Plan size: 49
+1:
+(navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b2 b1)
+ 
+2:
+(sample_rock rover0 rover0store waypoint2)
+ 
+3:
+(calibrate rover1 camera1 objective0 waypoint0)
+ 
+4:
+(take_image rover1 waypoint0 objective0 camera1 low_res)
+ 
+5:
+(calibrate rover1 camera1 objective0 waypoint0)
+ 
+6:
+(take_image rover1 waypoint0 objective1 camera1 low_res)
+ 
+7:
+(navigate-bat rover1 waypoint0 waypoint2 bat1 b4 b2 b1)
+ 
+8:
+(drop rover0 rover0store)
+ 
+9:
+(sample_soil rover0 rover0store waypoint2)
+ 
+10:
+(tow_lander rover1 rover0 general waypoint2 waypoint1 bat1 bat0 b4 b1 b0 b4 b1 b0)
+ 
+11:
+(recharge rover0 general waypoint1 bat0 b4 b0)
+ 
+12:
+(navigate-bat rover0 waypoint1 waypoint3 bat0 b4 b4 b3)
+ 
+13:
+(communicate_rock_data rover0 general waypoint2 waypoint3 waypoint1)
+ 
+14:
+(communicate_soil_data rover0 general waypoint2 waypoint3 waypoint1)
+ 
+15:
+(navigate-bat rover0 waypoint3 waypoint0 bat0 b4 b3 b2)
+ 
+16:
+(drop rover0 rover0store)
+ 
+17:
+(sample_soil rover0 rover0store waypoint0)
+ 
+18:
+(communicate_soil_data rover0 general waypoint0 waypoint0 waypoint1)
+ 
+19:
+(navigate-bat rover0 waypoint0 waypoint3 bat0 b4 b2 b1)
+ 
+20:
+(recharge rover1 general waypoint1 bat1 b4 b0)
+ 
+21:
+(navigate-bat rover1 waypoint1 waypoint0 bat1 b4 b4 b3)
+ 
+22:
+(communicate_image_data rover1 general objective1 low_res waypoint0 waypoint1)
+ 
+23:
+(communicate_image_data rover1 general objective0 low_res waypoint0 waypoint1)
+ 
+24:
+(drop rover0 rover0store)
+ 
+25:
+(sample_rock rover0 rover0store waypoint3)
+ 
+26:
+(communicate_rock_data rover0 general waypoint3 waypoint3 waypoint1)
+ 
+27:
+(drop rover0 rover0store)
+ 
+28:
+(sample_soil rover0 rover0store waypoint3)
+ 
+29:
+(communicate_soil_data rover0 general waypoint3 waypoint3 waypoint1)
+ 
+30:
+(calibrate rover1 camera1 objective0 waypoint0)
+ 
+31:
+(take_image rover1 waypoint0 objective0 camera1 colour)
+ 
+32:
+(communicate_image_data rover1 general objective0 colour waypoint0 waypoint1)
+ 
+33:
+(calibrate rover1 camera1 objective0 waypoint0)
+ 
+34:
+(take_image rover1 waypoint0 objective0 camera1 high_res)
+ 
+35:
+(communicate_image_data rover1 general objective0 high_res waypoint0 waypoint1)
+ 
+36:
+(calibrate rover1 camera1 objective0 waypoint0)
+ 
+37:
+(take_image rover1 waypoint0 objective1 camera1 colour)
+ 
+38:
+(communicate_image_data rover1 general objective1 colour waypoint0 waypoint1)
+ 
+39:
+(calibrate rover1 camera1 objective0 waypoint0)
+ 
+40:
+(take_image rover1 waypoint0 objective1 camera1 high_res)
+ 
+41:
+(communicate_image_data rover1 general objective1 high_res waypoint0 waypoint1)
+ 
+42:
+(navigate-bat rover0 waypoint3 waypoint1 bat0 b4 b1 b0)
+ 
+43:
+(recharge rover0 general waypoint1 bat0 b4 b0)
+ 
+44:
+(navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b4 b3)
+ 
+45:
+(navigate-bat rover0 waypoint2 waypoint1 bat0 b4 b3 b2)
+ 
+46:
+(drop rover0 rover0store)
+ 
+47:
+(sample_rock rover0 rover0store waypoint1)
+ 
+48:
+(navigate-bat rover0 waypoint1 waypoint2 bat0 b4 b2 b1)
+ 
+49:
+(communicate_rock_data rover0 general waypoint1 waypoint2 waypoint1)
+ 
+
+Plan Validation details
+-----------------------
+
+Checking next happening (time 1)
+Deleting (at rover0 waypoint1)
+Deleting (battery_installed rover0 bat0 b4 b2)
+Adding (at rover0 waypoint2)
+Adding (battery_installed rover0 bat0 b4 b1)
+
+Checking next happening (time 2)
+Deleting (empty rover0store)
+Deleting (at_rock_sample waypoint2)
+Adding (full rover0store)
+Adding (have_rock_analysis rover0 waypoint2)
+
+Checking next happening (time 3)
+Adding (calibrated camera1 rover1)
+
+Checking next happening (time 4)
+Deleting (calibrated camera1 rover1)
+Adding (have_image rover1 objective0 low_res)
+
+Checking next happening (time 5)
+Adding (calibrated camera1 rover1)
+
+Checking next happening (time 6)
+Deleting (calibrated camera1 rover1)
+Adding (have_image rover1 objective1 low_res)
+
+Checking next happening (time 7)
+Deleting (at rover1 waypoint0)
+Deleting (battery_installed rover1 bat1 b4 b2)
+Adding (at rover1 waypoint2)
+Adding (battery_installed rover1 bat1 b4 b1)
+
+Checking next happening (time 8)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 9)
+Deleting (empty rover0store)
+Deleting (at_soil_sample waypoint2)
+Adding (full rover0store)
+Adding (have_soil_analysis rover0 waypoint2)
+
+Checking next happening (time 10)
+Deleting (at rover1 waypoint2)
+Deleting (at rover0 waypoint2)
+Deleting (at_lander general waypoint2)
+Deleting (battery_installed rover1 bat1 b4 b1)
+Deleting (battery_installed rover0 bat0 b4 b1)
+Adding (at rover1 waypoint1)
+Adding (at rover0 waypoint1)
+Adding (at_lander general waypoint1)
+Adding (battery_installed rover1 bat1 b4 b0)
+Adding (battery_installed rover0 bat0 b4 b0)
+
+Checking next happening (time 11)
+Deleting (battery_installed rover0 bat0 b4 b0)
+Adding (battery_installed rover0 bat0 b4 b4)
+
+Checking next happening (time 12)
+Deleting (at rover0 waypoint1)
+Deleting (battery_installed rover0 bat0 b4 b4)
+Adding (at rover0 waypoint3)
+Adding (battery_installed rover0 bat0 b4 b3)
+
+Checking next happening (time 13)
+WARNING: (communicate_rock_data rover0 general waypoint2 waypoint3 waypoint1) adds and deletes the literal (available rover0)
+WARNING: (communicate_rock_data rover0 general waypoint2 waypoint3 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint2)
+Adding (available rover0)
+
+Checking next happening (time 14)
+WARNING: (communicate_soil_data rover0 general waypoint2 waypoint3 waypoint1) adds and deletes the literal (available rover0)
+WARNING: (communicate_soil_data rover0 general waypoint2 waypoint3 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint2)
+Adding (available rover0)
+
+Checking next happening (time 15)
+Deleting (at rover0 waypoint3)
+Deleting (battery_installed rover0 bat0 b4 b3)
+Adding (at rover0 waypoint0)
+Adding (battery_installed rover0 bat0 b4 b2)
+
+Checking next happening (time 16)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 17)
+Deleting (empty rover0store)
+Deleting (at_soil_sample waypoint0)
+Adding (full rover0store)
+Adding (have_soil_analysis rover0 waypoint0)
+
+Checking next happening (time 18)
+WARNING: (communicate_soil_data rover0 general waypoint0 waypoint0 waypoint1) adds and deletes the literal (available rover0)
+WARNING: (communicate_soil_data rover0 general waypoint0 waypoint0 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint0)
+Adding (available rover0)
+
+Checking next happening (time 19)
+Deleting (at rover0 waypoint0)
+Deleting (battery_installed rover0 bat0 b4 b2)
+Adding (at rover0 waypoint3)
+Adding (battery_installed rover0 bat0 b4 b1)
+
+Checking next happening (time 20)
+Deleting (battery_installed rover1 bat1 b4 b0)
+Adding (battery_installed rover1 bat1 b4 b4)
+
+Checking next happening (time 21)
+Deleting (at rover1 waypoint1)
+Deleting (battery_installed rover1 bat1 b4 b4)
+Adding (at rover1 waypoint0)
+Adding (battery_installed rover1 bat1 b4 b3)
+
+Checking next happening (time 22)
+WARNING: (communicate_image_data rover1 general objective1 low_res waypoint0 waypoint1) adds and deletes the literal (available rover1)
+WARNING: (communicate_image_data rover1 general objective1 low_res waypoint0 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover1)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective1 low_res)
+Adding (available rover1)
+
+Checking next happening (time 23)
+WARNING: (communicate_image_data rover1 general objective0 low_res waypoint0 waypoint1) adds and deletes the literal (available rover1)
+WARNING: (communicate_image_data rover1 general objective0 low_res waypoint0 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover1)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective0 low_res)
+Adding (available rover1)
+
+Checking next happening (time 24)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 25)
+Deleting (empty rover0store)
+Deleting (at_rock_sample waypoint3)
+Adding (full rover0store)
+Adding (have_rock_analysis rover0 waypoint3)
+
+Checking next happening (time 26)
+WARNING: (communicate_rock_data rover0 general waypoint3 waypoint3 waypoint1) adds and deletes the literal (available rover0)
+WARNING: (communicate_rock_data rover0 general waypoint3 waypoint3 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint3)
+Adding (available rover0)
+
+Checking next happening (time 27)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 28)
+Deleting (empty rover0store)
+Deleting (at_soil_sample waypoint3)
+Adding (full rover0store)
+Adding (have_soil_analysis rover0 waypoint3)
+
+Checking next happening (time 29)
+WARNING: (communicate_soil_data rover0 general waypoint3 waypoint3 waypoint1) adds and deletes the literal (available rover0)
+WARNING: (communicate_soil_data rover0 general waypoint3 waypoint3 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_soil_data waypoint3)
+Adding (available rover0)
+
+Checking next happening (time 30)
+Adding (calibrated camera1 rover1)
+
+Checking next happening (time 31)
+Deleting (calibrated camera1 rover1)
+Adding (have_image rover1 objective0 colour)
+
+Checking next happening (time 32)
+WARNING: (communicate_image_data rover1 general objective0 colour waypoint0 waypoint1) adds and deletes the literal (available rover1)
+WARNING: (communicate_image_data rover1 general objective0 colour waypoint0 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover1)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective0 colour)
+Adding (available rover1)
+
+Checking next happening (time 33)
+Adding (calibrated camera1 rover1)
+
+Checking next happening (time 34)
+Deleting (calibrated camera1 rover1)
+Adding (have_image rover1 objective0 high_res)
+
+Checking next happening (time 35)
+WARNING: (communicate_image_data rover1 general objective0 high_res waypoint0 waypoint1) adds and deletes the literal (available rover1)
+WARNING: (communicate_image_data rover1 general objective0 high_res waypoint0 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover1)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective0 high_res)
+Adding (available rover1)
+
+Checking next happening (time 36)
+Adding (calibrated camera1 rover1)
+
+Checking next happening (time 37)
+Deleting (calibrated camera1 rover1)
+Adding (have_image rover1 objective1 colour)
+
+Checking next happening (time 38)
+WARNING: (communicate_image_data rover1 general objective1 colour waypoint0 waypoint1) adds and deletes the literal (available rover1)
+WARNING: (communicate_image_data rover1 general objective1 colour waypoint0 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover1)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective1 colour)
+Adding (available rover1)
+
+Checking next happening (time 39)
+Adding (calibrated camera1 rover1)
+
+Checking next happening (time 40)
+Deleting (calibrated camera1 rover1)
+Adding (have_image rover1 objective1 high_res)
+
+Checking next happening (time 41)
+WARNING: (communicate_image_data rover1 general objective1 high_res waypoint0 waypoint1) adds and deletes the literal (available rover1)
+WARNING: (communicate_image_data rover1 general objective1 high_res waypoint0 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover1)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_image_data objective1 high_res)
+Adding (available rover1)
+
+Checking next happening (time 42)
+Deleting (at rover0 waypoint3)
+Deleting (battery_installed rover0 bat0 b4 b1)
+Adding (at rover0 waypoint1)
+Adding (battery_installed rover0 bat0 b4 b0)
+
+Checking next happening (time 43)
+Deleting (battery_installed rover0 bat0 b4 b0)
+Adding (battery_installed rover0 bat0 b4 b4)
+
+Checking next happening (time 44)
+Deleting (at rover0 waypoint1)
+Deleting (battery_installed rover0 bat0 b4 b4)
+Adding (at rover0 waypoint2)
+Adding (battery_installed rover0 bat0 b4 b3)
+
+Checking next happening (time 45)
+Deleting (at rover0 waypoint2)
+Deleting (battery_installed rover0 bat0 b4 b3)
+Adding (at rover0 waypoint1)
+Adding (battery_installed rover0 bat0 b4 b2)
+
+Checking next happening (time 46)
+Deleting (full rover0store)
+Adding (empty rover0store)
+
+Checking next happening (time 47)
+Deleting (empty rover0store)
+Deleting (at_rock_sample waypoint1)
+Adding (full rover0store)
+Adding (have_rock_analysis rover0 waypoint1)
+
+Checking next happening (time 48)
+Deleting (at rover0 waypoint1)
+Deleting (battery_installed rover0 bat0 b4 b2)
+Adding (at rover0 waypoint2)
+Adding (battery_installed rover0 bat0 b4 b1)
+
+Checking next happening (time 49)
+WARNING: (communicate_rock_data rover0 general waypoint1 waypoint2 waypoint1) adds and deletes the literal (available rover0)
+WARNING: (communicate_rock_data rover0 general waypoint1 waypoint2 waypoint1) adds and deletes the literal (channel_free general)
+Deleting (available rover0)
+Deleting (channel_free general)
+Adding (channel_free general)
+Adding (communicated_rock_data waypoint1)
+Adding (available rover0)
+Plan executed successfully - checking goal
+Plan valid
+Final value: 49 
+
+Successful plans:
+Value: 49
+ plan 49 
+

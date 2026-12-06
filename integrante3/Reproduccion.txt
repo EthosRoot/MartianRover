@@ -1,0 +1,5 @@
+Fast Downward release-24.06.1, alias lama-first. En estas ejecuciones se compilaron los componentes necesarios con g++ -O1 -DNDEBUG.
+Con fast-downward.py y los PDDL en el directorio de trabajo:
+python fast-downward.py --alias lama-first --plan-file original.plan rovers_dominio.pddl rovers_problema.pddl
+python fast-downward.py --alias lama-first --plan-file caso21.plan rovers_dominio.pddl rovers_parte2.1_problema.pddl
+python replay.py rovers_dominio.pddl rovers_parte2.1_problema.pddl caso21.plan

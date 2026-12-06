@@ -1,0 +1,4 @@
+original.plan: 12 acciones aplicables; 3/3 metas finales.
+Posicion y bateria: [('at', 'rover0', 'waypoint3'), ('battery_installed', 'rover0', 'bat0', 'b4', 'b2')]
+caso21.plan: 19 acciones aplicables; 6/6 metas finales.
+Posicion y bateria: [('at', 'rover0', 'waypoint1'), ('battery_installed', 'rover0', 'bat0', 'b4', 'b1')]
